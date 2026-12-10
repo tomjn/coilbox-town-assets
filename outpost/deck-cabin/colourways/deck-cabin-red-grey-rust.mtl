@@ -5,3 +5,4 @@ Ks 0 0 0
 d 1
 illum 1
 map_Kd ../textures/red-grey-rust.png
+map_Bump ../textures/red-grey-rust_normals.png
