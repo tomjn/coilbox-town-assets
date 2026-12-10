@@ -5,3 +5,4 @@ Ks 0 0 0
 d 1
 illum 1
 map_Kd ../textures/standard.png
+map_Bump ../textures/standard_normals.png
