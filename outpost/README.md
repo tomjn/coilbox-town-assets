@@ -1,3 +1,5 @@
+[Coilbox conquest town models](../README.md) / outpost
+
 # outpost
 
 Structures from the sealed outposts on red, moon, volcanic and acid planets.

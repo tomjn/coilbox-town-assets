@@ -1,3 +1,5 @@
+[Coilbox conquest town models](../README.md) / street-furniture
+
 # street-furniture
 
 Street furniture from the Persepolis map: rows of bollards and railings, a utility cabinet, a mailbox and a bus shelter in a bollard row, a kiosk, a street lamp, a traffic signal and a tree.

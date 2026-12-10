@@ -1,3 +1,5 @@
+[Coilbox conquest town models](../README.md) / open-town
+
 # open-town
 
 Buildings from the open towns on temperate, desert and ice planets.
