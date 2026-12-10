@@ -5,3 +5,4 @@ Ks 0 0 0
 d 1
 illum 1
 map_Kd ../textures/temperate-banded.png
+map_Bump ../textures/temperate-banded_normals.png

@@ -5,3 +5,4 @@ Ks 0 0 0
 d 1
 illum 1
 map_Kd ../textures/temperate-blue-glass.png
+map_Bump ../textures/temperate-blue-glass_normals.png

@@ -5,3 +5,4 @@ Ks 0 0 0
 d 1
 illum 1
 map_Kd ../textures/ice-smoke-glass.png
+map_Bump ../textures/ice-smoke-glass_normals.png
