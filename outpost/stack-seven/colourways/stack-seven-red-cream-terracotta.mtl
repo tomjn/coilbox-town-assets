@@ -5,3 +5,4 @@ Ks 0 0 0
 d 1
 illum 1
 map_Kd ../textures/red-cream-terracotta.png
+map_Bump ../textures/red-cream-terracotta_normals.png

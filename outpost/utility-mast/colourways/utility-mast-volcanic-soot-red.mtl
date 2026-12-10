@@ -5,3 +5,4 @@ Ks 0 0 0
 d 1
 illum 1
 map_Kd ../textures/volcanic-soot-red.png
+map_Bump ../textures/volcanic-soot-red_normals.png
