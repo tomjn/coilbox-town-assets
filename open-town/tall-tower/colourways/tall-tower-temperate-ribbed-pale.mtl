@@ -5,3 +5,4 @@ Ks 0 0 0
 d 1
 illum 1
 map_Kd ../textures/temperate-ribbed-pale.png
+map_Bump ../textures/temperate-ribbed-pale_normals.png
