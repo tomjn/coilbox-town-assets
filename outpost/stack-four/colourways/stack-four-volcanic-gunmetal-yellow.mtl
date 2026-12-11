@@ -4,5 +4,5 @@ Kd 1 1 1
 Ks 0 0 0
 d 1
 illum 1
-map_Kd ../textures/volcanic-gunmetal-yellow.png
-map_Bump ../textures/volcanic-gunmetal-yellow_normals.png
+map_Kd ../../../recoil/unittextures/outpost-stack-four-volcanic-gunmetal-yellow.png
+map_Bump ../../../recoil/unittextures/outpost-stack-four-moon-white-orange_normals.png

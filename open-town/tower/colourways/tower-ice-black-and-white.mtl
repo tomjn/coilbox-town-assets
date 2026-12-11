@@ -4,5 +4,5 @@ Kd 1 1 1
 Ks 0 0 0
 d 1
 illum 1
-map_Kd ../textures/ice-black-and-white.png
-map_Bump ../textures/ice-black-and-white_normals.png
+map_Kd ../../../recoil/unittextures/open-town-tower-ice-black-and-white.png
+map_Bump ../../../recoil/unittextures/open-town-tower-temperate-blue-glass_normals.png

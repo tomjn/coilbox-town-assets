@@ -4,5 +4,5 @@ Kd 1 1 1
 Ks 0 0 0
 d 1
 illum 1
-map_Kd ../textures/acid-gunmetal-lime.png
-map_Bump ../textures/acid-gunmetal-lime_normals.png
+map_Kd ../../../recoil/unittextures/outpost-saucer-watch-acid-gunmetal-lime.png
+map_Bump ../../../recoil/unittextures/outpost-saucer-watch-moon-white-orange_normals.png

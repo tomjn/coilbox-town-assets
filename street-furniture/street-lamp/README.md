@@ -8,4 +8,4 @@ Shared by every colourway: [STL](street-lamp.stl), [ambient occlusion map](stree
 
 | | | | |
 |---|---|---|---|
-| <img src="previews/standard.png" width="200" alt="street-lamp in standard"><br>`standard`<br>[OBJ](colourways/street-lamp-standard.obj), [texture](textures/standard.png), [normals](textures/standard_normals.png), [s3o](../../recoil/objects3d/street-furniture-street-lamp-standard.s3o) |   |   |   |
+| <img src="previews/standard.png" width="200" alt="street-lamp in standard"><br>`standard`<br>[OBJ](colourways/street-lamp-standard.obj), [texture](../../recoil/unittextures/street-furniture-street-lamp-standard.png), [normals](../../recoil/unittextures/street-furniture-street-lamp-standard_normals.png), [s3o](../../recoil/objects3d/street-furniture-street-lamp-standard.s3o) |   |   |   |

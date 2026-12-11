@@ -4,5 +4,5 @@ Kd 1 1 1
 Ks 0 0 0
 d 1
 illum 1
-map_Kd ../textures/acid-white-yellow.png
-map_Bump ../textures/acid-white-yellow_normals.png
+map_Kd ../../../recoil/unittextures/outpost-dome-great-acid-white-yellow.png
+map_Bump ../../../recoil/unittextures/outpost-dome-great-moon-white-orange_normals.png

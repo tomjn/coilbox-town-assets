@@ -4,5 +4,5 @@ Kd 1 1 1
 Ks 0 0 0
 d 1
 illum 1
-map_Kd ../textures/acid-green-teal.png
-map_Bump ../textures/acid-green-teal_normals.png
+map_Kd ../../../recoil/unittextures/outpost-capsule-great-stack-acid-green-teal.png
+map_Bump ../../../recoil/unittextures/outpost-capsule-great-stack-moon-white-orange_normals.png

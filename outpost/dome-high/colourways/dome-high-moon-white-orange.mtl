@@ -4,5 +4,5 @@ Kd 1 1 1
 Ks 0 0 0
 d 1
 illum 1
-map_Kd ../textures/moon-white-orange.png
-map_Bump ../textures/moon-white-orange_normals.png
+map_Kd ../../../recoil/unittextures/outpost-dome-high-moon-white-orange.png
+map_Bump ../../../recoil/unittextures/outpost-dome-high-moon-white-orange_normals.png

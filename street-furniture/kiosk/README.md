@@ -8,4 +8,4 @@ Shared by every colourway: [STL](kiosk.stl), [ambient occlusion map](kiosk_ao.pn
 
 | | | | |
 |---|---|---|---|
-| <img src="previews/standard.png" width="200" alt="kiosk in standard"><br>`standard`<br>[OBJ](colourways/kiosk-standard.obj), [texture](textures/standard.png), [normals](textures/standard_normals.png), [s3o](../../recoil/objects3d/street-furniture-kiosk-standard.s3o) |   |   |   |
+| <img src="previews/standard.png" width="200" alt="kiosk in standard"><br>`standard`<br>[OBJ](colourways/kiosk-standard.obj), [texture](../../recoil/unittextures/street-furniture-kiosk-standard.png), [normals](../../recoil/unittextures/street-furniture-kiosk-standard_normals.png), [s3o](../../recoil/objects3d/street-furniture-kiosk-standard.s3o) |   |   |   |

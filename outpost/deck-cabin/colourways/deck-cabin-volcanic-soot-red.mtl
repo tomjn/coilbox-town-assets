@@ -4,5 +4,5 @@ Kd 1 1 1
 Ks 0 0 0
 d 1
 illum 1
-map_Kd ../textures/volcanic-soot-red.png
-map_Bump ../textures/volcanic-soot-red_normals.png
+map_Kd ../../../recoil/unittextures/outpost-deck-cabin-volcanic-soot-red.png
+map_Bump ../../../recoil/unittextures/outpost-deck-cabin-moon-white-orange_normals.png

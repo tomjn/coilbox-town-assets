@@ -8,4 +8,4 @@ Shared by every colourway: [STL](traffic-signal.stl), [ambient occlusion map](tr
 
 | | | | |
 |---|---|---|---|
-| <img src="previews/standard.png" width="200" alt="traffic-signal in standard"><br>`standard`<br>[OBJ](colourways/traffic-signal-standard.obj), [texture](textures/standard.png), [normals](textures/standard_normals.png), [s3o](../../recoil/objects3d/street-furniture-traffic-signal-standard.s3o) |   |   |   |
+| <img src="previews/standard.png" width="200" alt="traffic-signal in standard"><br>`standard`<br>[OBJ](colourways/traffic-signal-standard.obj), [texture](../../recoil/unittextures/street-furniture-traffic-signal-standard.png), [normals](../../recoil/unittextures/street-furniture-traffic-signal-standard_normals.png), [s3o](../../recoil/objects3d/street-furniture-traffic-signal-standard.s3o) |   |   |   |
